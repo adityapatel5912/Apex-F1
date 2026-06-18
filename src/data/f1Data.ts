@@ -16,6 +16,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Ferrari',
     color: '#E80020',
     logoBg: 'bg-gradient-to-br from-red-800 to-red-600',
+    logo: '/images/teams/ferrari.png',
     points: 312,
     wins: 4,
     podiums: 11,
@@ -25,8 +26,7 @@ export const TEAMS: Team[] = [
     bio: 'The oldest and most successful active team in Formula One, Scuderia Ferrari represents racing passion, Italian heritage, and unparalleled motorsport prestige. For 2026, Ferrari shocked the sporting world by pairing seven-time champion Lewis Hamilton with Charles Leclerc.',
     history: [
       { year: 2025, points: 518, position: 2 },
-      { year: 2024, points: 406, position: 3 },
-      { year: 2023, points: 406, position: 3 }
+      { year: 2024, points: 406, position: 3 }
     ],
     stats: {
       fastestLaps: 264,
@@ -43,6 +43,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Mercedes',
     color: '#FF8000',
     logoBg: 'bg-gradient-to-br from-orange-600 to-amber-500',
+    logo: '/images/teams/mclaren.png',
     points: 345,
     wins: 5,
     podiums: 13,
@@ -52,8 +53,7 @@ export const TEAMS: Team[] = [
     bio: 'McLaren Racing has established itself as an innovative powerhouse. Boasting a championship-winning pedigree and a modern engineering core, the Woking-based outfit enters 2026 leading the fight with their stellar driver lineup of Lando Norris and Oscar Piastri.',
     history: [
       { year: 2025, points: 625, position: 1 },
-      { year: 2024, points: 560, position: 1 },
-      { year: 2023, points: 302, position: 4 }
+      { year: 2024, points: 560, position: 1 }
     ],
     stats: {
       fastestLaps: 168,
@@ -70,6 +70,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Red Bull Ford',
     color: '#001A30',
     logoBg: 'bg-gradient-to-br from-blue-950 to-blue-900',
+    logo: '/images/teams/redbull.png',
     points: 288,
     wins: 3,
     podiums: 8,
@@ -79,8 +80,7 @@ export const TEAMS: Team[] = [
     bio: 'Famed for their aggressive aerodynamic design and strategy dominance, Red Bull Racing transitions to the Red Bull Ford powertrain era in 2026. Spearheaded by multi-champion Max Verstappen with rising star Liam Lawson in the second seat.',
     history: [
       { year: 2025, points: 485, position: 3 },
-      { year: 2024, points: 575, position: 2 },
-      { year: 2023, points: 860, position: 1 }
+      { year: 2024, points: 575, position: 2 }
     ],
     stats: {
       fastestLaps: 98,
@@ -97,6 +97,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Mercedes',
     color: '#27F4D2',
     logoBg: 'bg-gradient-to-br from-slate-900 to-teal-950',
+    logo: '/images/teams/mercedes.png',
     points: 194,
     wins: 1,
     podiums: 5,
@@ -106,8 +107,7 @@ export const TEAMS: Team[] = [
     bio: 'Determined to reclaim total supremacy with the 2026 active aerodynamics engine shake-up. George Russell serves as team leader alongside Italy’s sensational teenage prodigy, Andrea Kimi Antonelli.',
     history: [
       { year: 2025, points: 390, position: 4 },
-      { year: 2024, points: 322, position: 4 },
-      { year: 2023, points: 409, position: 2 }
+      { year: 2024, points: 322, position: 4 }
     ],
     stats: {
       fastestLaps: 108,
@@ -124,6 +124,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Honda',
     color: '#229971',
     logoBg: 'bg-gradient-to-br from-emerald-950 to-emerald-800',
+    logo: '/images/teams/astonmartin.png',
     points: 132,
     wins: 0,
     podiums: 3,
@@ -133,8 +134,7 @@ export const TEAMS: Team[] = [
     bio: 'With the arrival of legendary designer Adrian Newey and exclusive factory power from Honda, Aston Martin has entered a brand new era in 2026. Fernando Alonso and Lance Stroll spearhead their ambitious assault on the frontrunners.',
     history: [
       { year: 2025, points: 215, position: 5 },
-      { year: 2024, points: 86, position: 5 },
-      { year: 2023, points: 280, position: 5 }
+      { year: 2024, points: 86, position: 5 }
     ],
     stats: {
       fastestLaps: 12,
@@ -151,6 +151,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Mercedes',
     color: '#005AFF',
     logoBg: 'bg-gradient-to-br from-blue-900 to-indigo-950',
+    logo: '/images/teams/williams.png',
     points: 98,
     wins: 0,
     podiums: 1,
@@ -160,8 +161,7 @@ export const TEAMS: Team[] = [
     bio: 'One of the sport’s heritage pillars, Williams continues its aggressive long-term rebuild under James Vowles. In 2026, Carlos Sainz partner’s Alex Albon, forming what is globally recognized as one of the grid’s most consistent and potent driver pairings.',
     history: [
       { year: 2025, points: 42, position: 8 },
-      { year: 2024, points: 17, position: 9 },
-      { year: 2023, points: 28, position: 7 }
+      { year: 2024, points: 17, position: 9 }
     ],
     stats: {
       fastestLaps: 133,
@@ -178,6 +178,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Ferrari',
     color: '#E60000',
     logoBg: 'bg-gradient-to-br from-gray-950 to-red-950',
+    logo: '/images/teams/haas.png',
     points: 44,
     wins: 0,
     podiums: 0,
@@ -187,8 +188,7 @@ export const TEAMS: Team[] = [
     bio: 'America’s F1 team has undergone a complete culture change under Ayao Komatsu. Fielded for 2026 with a brand-new driver squad: the hard-nosed veteran Esteban Ocon partnering Ferrari academy prodigy Oliver Bearman.',
     history: [
       { year: 2025, points: 55, position: 6 },
-      { year: 2024, points: 38, position: 7 },
-      { year: 2023, points: 12, position: 10 }
+      { year: 2024, points: 38, position: 7 }
     ],
     stats: {
       fastestLaps: 2,
@@ -205,6 +205,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Mercedes',
     color: '#FF007F',
     logoBg: 'bg-gradient-to-br from-pink-900 to-blue-900',
+    logo: '/images/teams/alpine.png',
     points: 38,
     wins: 0,
     podiums: 0,
@@ -214,8 +215,7 @@ export const TEAMS: Team[] = [
     bio: 'Moving to a Mercedes-supplied customer power unit architecture in 2026, Alpine seeks a complete structural reset. Pierre Gasly remains the veteran presence alongside Australia’s fast-charging Jack Doohan.',
     history: [
       { year: 2025, points: 49, position: 7 },
-      { year: 2024, points: 49, position: 8 },
-      { year: 2023, points: 120, position: 6 }
+      { year: 2024, points: 49, position: 8 }
     ],
     stats: {
       fastestLaps: 15,
@@ -232,6 +232,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Red Bull Ford',
     color: '#5C1DFF',
     logoBg: 'bg-gradient-to-br from-indigo-800 to-purple-900',
+    logo: '/images/teams/vcarb.png',
     points: 27,
     wins: 0,
     podiums: 0,
@@ -241,8 +242,7 @@ export const TEAMS: Team[] = [
     bio: 'Part of the Red Bull racing ecosystem, Faenza-based VCARB pairs their experienced energetic leader Yuki Tsunoda with French super-rookie Isack Hadjar, utilizing Red Bull Ford powertrains.',
     history: [
       { year: 2025, points: 38, position: 9 },
-      { year: 2024, points: 44, position: 6 },
-      { year: 2023, points: 25, position: 8 }
+      { year: 2024, points: 44, position: 6 }
     ],
     stats: {
       fastestLaps: 3,
@@ -259,6 +259,7 @@ export const TEAMS: Team[] = [
     powerUnit: 'Audi',
     color: '#00E6FF',
     logoBg: 'bg-gradient-to-br from-zinc-900 to-zinc-950 border border-teal-500/30',
+    logo: '/images/teams/audi.png',
     points: 12,
     wins: 0,
     podiums: 0,
@@ -268,8 +269,7 @@ export const TEAMS: Team[] = [
     bio: '2026 marks the historic full entry of German brand Audi, taking over Sauber completely. Led by industry icon Mattia Binotto, they boast a state-of-the-art power unit coupled with veteran Nico Hulkenberg and 2024 F2 champion Gabriel Bortoleto.',
     history: [
       { year: 2025, points: 4, position: 10 },
-      { year: 2024, points: 0, position: 10 },
-      { year: 2023, points: 16, position: 9 }
+      { year: 2024, points: 0, position: 10 }
     ],
     stats: {
       fastestLaps: 0,
@@ -300,8 +300,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Max Verstappen is a generational racing talent, combining relentless race pace, lethal defensive driving, and flawless calculated intelligence. Famed for clinching his first titles in extreme circumstances, Max represents Red Bull’s aggressive design philosophy.',
     history: [
       { year: 2025, team: 'Red Bull Racing', points: 388, position: 1 },
-      { year: 2024, team: 'Red Bull Racing', points: 437, position: 1 },
-      { year: 2023, team: 'Red Bull Racing', points: 575, position: 1 }
+      { year: 2024, team: 'Red Bull Racing', points: 437, position: 1 }
     ],
     seasonProgress: [25, 18, 25, 15, 25, 18, 18, 18, 18, 18]
   },
@@ -326,8 +325,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Highly technical, dynamic, and exceptionally fast, Lando Norris has matured into a superstar frontline championship contender. Carrying McLaren back to standard-setting race pace.',
     history: [
       { year: 2025, team: 'McLaren', points: 345, position: 2 },
-      { year: 2024, team: 'McLaren', points: 331, position: 2 },
-      { year: 2023, team: 'McLaren', points: 205, position: 6 }
+      { year: 2024, team: 'McLaren', points: 331, position: 2 }
     ],
     seasonProgress: [18, 25, 15, 18, 18, 25, 15, 15, 20, 13]
   },
@@ -352,8 +350,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Universally seen as the absolute fastest qualifier on the modern grid, Charles Leclerc combines extraordinary natural reflex control with deep historic loyalty to Scuderia Ferrari.',
     history: [
       { year: 2025, team: 'Ferrari', points: 312, position: 3 },
-      { year: 2024, team: 'Ferrari', points: 307, position: 3 },
-      { year: 2023, team: 'Ferrari', points: 206, position: 5 }
+      { year: 2024, team: 'Ferrari', points: 307, position: 3 }
     ],
     seasonProgress: [15, 15, 18, 25, 12, 15, 25, 12, 20, 14]
   },
@@ -378,8 +375,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Unflappable, surgically precise, and incredibly mature, Piastri is a calm-minded speed machine on track. Capable of executing high-pressure stint strategies with steel cold composure.',
     history: [
       { year: 2025, team: 'McLaren', points: 280, position: 4 },
-      { year: 2024, team: 'McLaren', points: 262, position: 4 },
-      { year: 2023, team: 'McLaren', points: 97, position: 9 }
+      { year: 2024, team: 'McLaren', points: 262, position: 4 }
     ],
     seasonProgress: [12, 20, 12, 12, 15, 20, 20, 25, 15, 12]
   },
@@ -404,8 +400,7 @@ export const DRIVERS: Driver[] = [
     bio: 'One of the greatest to ever grace a racing cockpit, Lewis Hamilton shifted from Mercedes to Ferrari in 2026 to chase an unprecedented eighth world championship in the iconic Rosso Corsa.',
     history: [
       { year: 2025, team: 'Mercedes', points: 190, position: 5 },
-      { year: 2024, team: 'Mercedes', points: 190, position: 6 },
-      { year: 2023, team: 'Mercedes', points: 234, position: 3 }
+      { year: 2024, team: 'Mercedes', points: 190, position: 6 }
     ],
     seasonProgress: [10, 12, 20, 10, 10, 12, 15, 18, 25, 9]
   },
@@ -430,8 +425,7 @@ export const DRIVERS: Driver[] = [
     bio: 'A fiercely aggressive overtaker, Russell is now the definitive leader of Mercedes. Known for supreme high-speed track navigation and analytical feedback.',
     history: [
       { year: 2025, team: 'Mercedes', points: 200, position: 4 },
-      { year: 2024, team: 'Mercedes', points: 177, position: 5 },
-      { year: 2023, team: 'Mercedes', points: 175, position: 8 }
+      { year: 2024, team: 'Mercedes', points: 177, position: 5 }
     ],
     seasonProgress: [8, 10, 10, 15, 8, 10, 12, 25, 10, 16]
   },
@@ -456,8 +450,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Known as the "smooth operator" and an absolute tactical mastermind. Sainz joins Williams under Grove’s legendary rebuild program, bringing elite GP experience and chassis tuning precision.',
     history: [
       { year: 2025, team: 'Ferrari', points: 212, position: 5 },
-      { year: 2024, team: 'Ferrari', points: 258, position: 5 },
-      { year: 2023, team: 'Ferrari', points: 200, position: 7 }
+      { year: 2024, team: 'Ferrari', points: 258, position: 5 }
     ],
     seasonProgress: [6, 8, 8, 6, 6, 8, 10, 8, 4, 4]
   },
@@ -482,8 +475,7 @@ export const DRIVERS: Driver[] = [
     bio: 'The ultimate veteran, Alonso’s racing IQ is unmatched. Powered in 2026 by Honda and the genius engineering designs of Adrian Newey, Fernando continues to defeat rivals half his age.',
     history: [
       { year: 2025, team: 'Aston Martin', points: 145, position: 6 },
-      { year: 2024, team: 'Aston Martin', points: 62, position: 9 },
-      { year: 2023, team: 'Aston Martin', points: 206, position: 4 }
+      { year: 2024, team: 'Aston Martin', points: 62, position: 9 }
     ],
     seasonProgress: [4, 6, 6, 8, 12, 10, 15, 10, 8, 3]
   },
@@ -508,8 +500,7 @@ export const DRIVERS: Driver[] = [
     bio: 'New Zealand’s relentless speed star, Liam Lawson secured the holy grail second seat at Oracle Red Bull Racing. Fierce, composed, and extremely confident wheel-to-wheel.',
     history: [
       { year: 2025, team: 'VCARB', points: 28, position: 10 },
-      { year: 2024, team: 'VCARB (Reserve)', points: 2, position: 20 },
-      { year: 2023, team: 'AlphaTauri', points: 2, position: 20 }
+      { year: 2024, team: 'VCARB (Reserve)', points: 2, position: 20 }
     ],
     seasonProgress: [2, 4, 15, 8, 12, 8, 10, 15, 10, 6]
   },
@@ -558,8 +549,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Refined, highly popular, and incredibly fast over a single flight lap. Albon continues to provide the technical core for Williams’ return to motorsport excellence.',
     history: [
       { year: 2025, team: 'Williams', points: 36, position: 8 },
-      { year: 2024, team: 'Williams', points: 12, position: 15 },
-      { year: 2023, team: 'Williams', points: 27, position: 13 }
+      { year: 2024, team: 'Williams', points: 12, position: 15 }
     ],
     seasonProgress: [0, 1, 2, 2, 4, 6, 6, 1, 4, 4]
   },
@@ -584,8 +574,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Possessing remarkable reflexes in mixed, changing, or extreme weather conditions. Stroll anchors the green Aston Martin AMR26 as it utilizes legendary Honda mechanical configurations.',
     history: [
       { year: 2025, team: 'Aston Martin', points: 70, position: 7 },
-      { year: 2024, team: 'Aston Martin', points: 24, position: 10 },
-      { year: 2023, team: 'Aston Martin', points: 74, position: 10 }
+      { year: 2024, team: 'Aston Martin', points: 24, position: 10 }
     ],
     seasonProgress: [1, 2, 4, 4, 6, 6, 4, 8, 5, 10]
   },
@@ -610,8 +599,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Famed for being one of the trickiest, most stubborn, and defensively outstanding wheel-to-wheel operators, Esteban Ocon leads America’s Haas crew in 2026.',
     history: [
       { year: 2025, team: 'Alpine', points: 25, position: 11 },
-      { year: 2024, team: 'Alpine', points: 15, position: 14 },
-      { year: 2023, team: 'Alpine', points: 58, position: 12 }
+      { year: 2024, team: 'Alpine', points: 15, position: 14 }
     ],
     seasonProgress: [0, 0, 1, 2, 2, 4, 6, 4, 5, 2]
   },
@@ -661,8 +649,7 @@ export const DRIVERS: Driver[] = [
     bio: 'An incredibly resilient character, Pierre Gasly centers Alpine F1’s Mercedes power unit shift. High cornering agility and great street track capabilities.',
     history: [
       { year: 2025, team: 'Alpine', points: 24, position: 12 },
-      { year: 2024, team: 'Alpine', points: 34, position: 12 },
-      { year: 2023, team: 'Alpine', points: 62, position: 11 }
+      { year: 2024, team: 'Alpine', points: 34, position: 12 }
     ],
     seasonProgress: [0, 0, 1, 1, 2, 4, 2, 8, 4, 2]
   },
@@ -687,8 +674,7 @@ export const DRIVERS: Driver[] = [
     bio: 'Yuki blends legendary outright raw velocity with newly mastered technical race management. Known for blistering overtaking runs in high-speed complexes.',
     history: [
       { year: 2025, team: 'VCARB', points: 10, position: 13 },
-      { year: 2024, team: 'VCARB', points: 22, position: 11 },
-      { year: 2023, team: 'AlphaTauri', points: 17, position: 14 }
+      { year: 2024, team: 'VCARB', points: 22, position: 11 }
     ],
     seasonProgress: [1, 0, 1, 2, 1, 4, 6, 2, 2, 2]
   },
@@ -761,8 +747,7 @@ export const DRIVERS: Driver[] = [
     bio: 'One of the most trusted names on the grid. Nico was picked by Audi for their historical entry due to his outstanding raw qualifying speed and master-level car development feedback.',
     history: [
       { year: 2025, team: 'Haas', points: 30, position: 9 },
-      { year: 2024, team: 'Haas', points: 22, position: 10 },
-      { year: 2023, team: 'Haas', points: 9, position: 16 }
+      { year: 2024, team: 'Haas', points: 22, position: 10 }
     ],
     seasonProgress: [0, 0, 1, 1, 2, 2, 2, 0, 2, 0]
   },
